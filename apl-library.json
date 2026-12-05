@@ -1,0 +1,20 @@
+{
+  "name": "certipy",
+  "package": "certipy",
+  "version": "1.0.0",
+  "title": "مكتبة certipy — مكتبة certipy للغة APL للغة APL",
+  "description": "مكتبة certipy للغة APL. كلمات عربية للغة APL تلف حزمة certipy.",
+  "entry": "certipy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "certipy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "certipy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-certipy"
+}
