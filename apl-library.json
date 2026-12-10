@@ -3,7 +3,7 @@
  "package": "certipy",
  "version": "1.0.0",
  "title": "مكتبة certipy للغة APL",
- "description": "مكتبة certipy للغة APL. كلمات عربية للغة APL تلف حزمة certipy.",
+ "description": "إنشاء شهادات TLS وتوقيعها بأسماء عربية: الملفات وحزمها وتحويلها إلى سجلات.",
  "entry": "certipy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
